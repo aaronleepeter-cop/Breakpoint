@@ -10,6 +10,9 @@ Python · SQL (DuckDB) · Power BI · DAX · Figma
 
 ![Overview page](images/overview.png)
 
+
+https://github.com/user-attachments/assets/480949e2-c459-49da-b4e1-f97a104a3232
+
 ## The project in 30 seconds
 
 I built a small version of a trade reconciliation desk. A Python script creates 15,000 trades and breaks 1,500 of them in five different ways. SQL rules hunt for those breaks, and a three page Power BI dashboard explains them and ends with a ranked list of fixes.
